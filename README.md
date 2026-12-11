@@ -184,15 +184,15 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 
 ## Profile views and stars
 
-![Profile Views](https://komarev.com/ghpvc/?username=richkeyricks&color=gold&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=richkeyricks&color=orange&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub followers](https://img.shields.io/github/followers/richkeyricks?style=for-the-badge&color=cyan&label=FOLLOWERS)
 
 
 ## Contribution Activity
 
-![3D Contribution Calendar](profile-3d-contrib/profile-night-rainbow.svg)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark)
 
-![Snake animation](output/github-contribution-grid-snake.svg)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=richkeyricks&layout=compact&theme=dark)
 
 
 ## Applications, 138+ built
