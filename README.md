@@ -217,3 +217,7 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 ## GitHub activity
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark" alt="RichKeyRick GitHub stats"></p>
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=richkeyricks&theme=dark" alt="RichKeyRick contribution streak"></p>
+
+<p align="center"><a href="https://github.com/richkeyricks/richkeyricks"><img src="https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-months-of-nights.webp" width="72%" alt="Months of sleepless nights, one star"></a></p>
+
+Copyright T. Ricky Husny (RichKeyRick).
