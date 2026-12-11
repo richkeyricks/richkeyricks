@@ -1,6 +1,8 @@
 ![RichKeyRick, AI engineer in his studio](assets/profile-banner-hq.webp)
 
 <h1 align="center">RichKeyRick</h1>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=Executive+AI+Architect;138%2B+AI+Applications+Built;Multi-Agent+Systems+and+RAG;AI+Audio+Mastering;Remote+Ready+from+Jakarta" alt="Typing"></p>
+
 
 <p align="center"><strong>T. Ricky Husny. Executive AI Architect and Full Stack Systems Engineer.</strong></p>
 
