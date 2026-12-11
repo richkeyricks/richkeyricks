@@ -21,6 +21,29 @@
   <img src="https://img.shields.io/badge/Jakarta-Indonesia_Remote_Ready-7c5c10?style=flat-square" alt="Jakarta">
 </p>
 
+## AI Application Development Services, Chatbot and AI Agent Builder
+
+**RichKeyRick (T. Ricky Husny)** is an Executive AI Architect and Full Stack Systems Engineer from Indonesia with 25+ years of experience, 138+ applications and website ecosystems reaching 190+ countries, 6 AI and machine learning certifications, and DOI registered AI research published through Zenodo. Founder and CEO of CreateMe AI and Haineo AI. Remote ready from Jakarta, Indonesia.
+
+## Services
+
+| Service | What you get |
+|---|---|
+| Custom AI application development | Consumer and business AI apps, PWA, Android, iOS, desktop |
+| AI chatbot and AI agent systems | Voice and text agents, RAG, automation, multi agent workflows |
+| AI audio mastering | Richkeyrick Audio Mastering, stem separation, streaming loudness |
+| AI image and content tools | CreateMe AI, multi provider image generation |
+| Trading automation | Telegram signal parsing and MetaTrader 5 execution systems |
+| AI consulting and audit | Architecture, product strategy, launch systems |
+
+## Products and research
+
+- Website and services: https://richkeyrick.com
+- AI mastering studio: https://mastering.richkeyrick.com
+- Books and digital products: Lynk and Gumroad under RichKeyRick
+- Scientific publications: DOI registered AI manuscripts on Zenodo, ORCID researcher identity
+- Video: https://www.youtube.com/@richkeyrick
+
 ## What I build
 
 AI consumer apps, audio tools, trading automation, and multi agent systems. Founder and CEO of CreateMe AI and Haineo AI, building an AI native operating system across desktop, Android, and iOS.
@@ -48,6 +71,20 @@ AI consumer apps, audio tools, trading automation, and multi agent systems. Foun
 ## Watch
 
 [![AURA AI Powered by FW JADE](https://img.youtube.com/vi/0FJOl8nMEg4/maxresdefault.jpg)](https://www.youtube.com/watch?v=0FJOl8nMEg4)
+
+## Frequently asked questions
+
+**Who is RichKeyRick?**
+RichKeyRick is the professional name of T. Ricky Husny, an Executive AI Architect and Full Stack Systems Engineer from Jakarta, Indonesia, with 25+ years of experience and 138+ applications built.
+
+**What AI services does RichKeyRick offer?**
+Custom AI application development, AI chatbots, AI agents, RAG automation, AI audio mastering, AI image tools, trading automation, and AI consulting.
+
+**Can RichKeyRick build an AI app for my brand?**
+Yes. Rituals, catalogs, expertise, and community habits can become an AI experience people open every day. Start at https://richkeyrick.com
+
+**Where can I see RichKeyRick products?**
+At https://richkeyrick.com, on YouTube at @richkeyrick, and in the featured repositories on this profile.
 
 ## Work with me
 
