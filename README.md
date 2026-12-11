@@ -70,7 +70,13 @@ AI consumer apps, audio tools, trading automation, and multi agent systems. Foun
 
 ## Watch
 
+**AURORA AI, face aura and gemstone app**
+
 [![AURA AI Powered by FW JADE](https://img.youtube.com/vi/0FJOl8nMEg4/maxresdefault.jpg)](https://www.youtube.com/watch?v=0FJOl8nMEg4)
+
+**CreateMe AI, image and content creator**
+
+[![CreateMe AI](https://img.youtube.com/vi/_tJP4wtm_BI/maxresdefault.jpg)](https://www.youtube.com/watch?v=_tJP4wtm_BI)
 
 ## Frequently asked questions
 
