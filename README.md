@@ -172,6 +172,33 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 ![Profile Views](https://komarev.com/ghpvc/?username=richkeyricks&color=gold&style=for-the-badge&label=PROFILE+VIEWS)
 ![GitHub followers](https://img.shields.io/github/followers/richkeyricks?style=for-the-badge&color=cyan&label=FOLLOWERS)
 
+
+## Contribution Activity
+
+![3D Contribution Calendar](profile-3d-contrib/profile-night-rainbow.svg)
+
+![Snake animation](output/github-contribution-grid-snake.svg)
+
+
+## Applications, 138+ built
+
+| Application | What it does |
+|---|---|
+| [A.L.I.E.N-G.O.D](https://github.com/richkeyricks/alien-god-richkeyrick) | World eye OSINT agent brain |
+| [SUPER EZ ADS](https://github.com/richkeyricks/super-ez-ads-richkeyrick) | Paid ads EZ and Pro |
+| [MYOM](https://github.com/richkeyricks/ai-llm-easy-training-myom) | Make your own AI model |
+| [Publisher Revenue](https://github.com/richkeyricks/adsense-adsterra-publisher-skill) | AdSense Adsterra playbook |
+| [AURORA AI](https://github.com/richkeyricks/aurora-ai-face-aura-gemstone) | Face aura gemstone app |
+| [ITC-FREE](https://github.com/richkeyricks/ITC-FREE) | AI Telegram MT5 trading |
+| [CreateMe](https://github.com/richkeyricks/CreateMe) | AI image content creator |
+| [AI Digital Human](https://github.com/richkeyricks/AI-Digital-Human---Interactive-Quantum-AI-) | Conversational avatar |
+| [Agentic World 3D](https://github.com/richkeyricks/agentic-world-3d) | 3D office 7 AI agents |
+| [Audio Mastering](https://mastering.richkeyrick.com) | AI mastering stems audit |
+| [AI Bareng](https://aibareng.online) | AI learning for beginners |
+| [Teknologi Viral](https://teknologiviral.com) | Indonesian tech news media |
+| [JualSecond](https://jualsecond.com) | Secondhand marketplace AI |
+| [RichKeyRick](https://richkeyrick.com) | 138+ applications portfolio |
+
 ## GitHub activity
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark" alt="RichKeyRick GitHub stats"></p>
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=richkeyricks&theme=dark" alt="RichKeyRick contribution streak"></p>
