@@ -150,6 +150,28 @@ Copyright © 2026 RichKeyRick, T. Ricky Husny.
 [![YouTube](https://img.shields.io/badge/YouTube-%40richkeyrick-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@richkeyrick)
 [![GitHub](https://img.shields.io/badge/GitHub-richkeyricks-black?style=for-the-badge&logo=github)](https://github.com/richkeyricks)
 
+
+## Applications and stores
+
+| Application | Store or live link |
+|---|---|
+| Richkeyrick Audio Mastering | https://mastering.richkeyrick.com |
+| Publisher Revenue skill | https://agensi.io/skills/publisher-revenue-adsense-adsterra-playbook |
+| SUPER EZ ADS skill | https://agensi.io/skills/super-ez-ads-super-ez-paid-ads-by-richkeyrick |
+| Gumroad store | https://richkeyrick.gumroad.com |
+| Scientific publications | https://zenodo.org/search?q=RichKeyRick |
+| AI Bareng | https://aibareng.online |
+| Teknologi Viral | https://teknologiviral.com |
+
+## Books and publications
+
+Bilingual scientific manuscripts on deep AI, published open access with permanent DOI through Zenodo, ORCID linked both ways. Books on Lynk for Indonesia and Gumroad in USD for the world: Cara Menjadi Billionaire dari AI, Cara Menjadi Kaya dan Sukses dari Nol, and the RichKeyRick AI series.
+
+## Profile views and stars
+
+![Profile Views](https://komarev.com/ghpvc/?username=richkeyricks&color=gold&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/richkeyricks?style=for-the-badge&color=cyan&label=FOLLOWERS)
+
 ## GitHub activity
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark" alt="RichKeyRick GitHub stats"></p>
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=richkeyricks&theme=dark" alt="RichKeyRick contribution streak"></p>
