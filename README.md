@@ -109,6 +109,47 @@ T. Ricky Husny, dikenal sebagai RichKeyRick, adalah Executive AI Architect dan F
 
 Copyright © 2026 RichKeyRick, T. Ricky Husny.
 
+
+## Featured: A.L.I.E.N-G.O.D and SUPER EZ ADS
+
+> **A.L.I.E.N-G.O.D** — Agentic Learning Intelligence Engine Network, Global Observation Dashboard. See the world like a god, act like an agent, learn like a brain. Public OSINT, cited evidence, Bayesian confidence.
+>
+> **SUPER EZ ADS (S.E.A)** — Super EZ Paid Ads by RichKeyRick. Zero confusion, zero budget leaks, Google Meta TikTok ads set in minutes.
+
+| Product | What it does |
+|---|---|
+| [A.L.I.E.N-G.O.D](https://github.com/richkeyricks/alien-god-richkeyrick) | World eye, curated OSINT, agent brain, 23 role team |
+| [SUPER EZ ADS](https://github.com/richkeyricks/super-ez-ads-richkeyrick) | Paid ads EZ mode and Pro audit, free teaser |
+| [Publisher Revenue](https://github.com/richkeyricks/adsense-adsterra-publisher-skill) | AdSense and Adsterra together without policy risk |
+| [MYOM](https://github.com/richkeyricks/ai-llm-easy-training-myom) | Make your own AI model on your own PC |
+| [AURORA AI](https://github.com/richkeyricks/aurora-ai-face-aura-gemstone) | Face aura and gemstone oracle app showcase |
+| [ITC-FREE](https://github.com/richkeyricks/ITC-FREE) | AI Telegram copy trading for MetaTrader 5 |
+| [CreateMe](https://github.com/richkeyricks/CreateMe) | AI image and content creator |
+| [AI Digital Human](https://github.com/richkeyricks/AI-Digital-Human---Interactive-Quantum-AI-) | Conversational avatar interface |
+
+## Tech Stack
+
+**Languages and Frameworks**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+**AI and ML**
+
+![LLM](https://img.shields.io/badge/LLM-Agents-gold?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-Cited%20Evidence-cyan?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/LoRA-Fine%20Tuning-blue?style=for-the-badge)
+![OSINT](https://img.shields.io/badge/OSINT-Public%20Data-green?style=for-the-badge)
+
+**Connect**
+
+[![Website](https://img.shields.io/badge/Website-richkeyrick.com-gold?style=for-the-badge)](https://richkeyrick.com)
+[![YouTube](https://img.shields.io/badge/YouTube-%40richkeyrick-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@richkeyrick)
+[![GitHub](https://img.shields.io/badge/GitHub-richkeyricks-black?style=for-the-badge&logo=github)](https://github.com/richkeyricks)
+
 ## GitHub activity
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark" alt="RichKeyRick GitHub stats"></p>
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=richkeyricks&theme=dark" alt="RichKeyRick contribution streak"></p>
