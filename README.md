@@ -144,6 +144,21 @@ Copyright © 2026 RichKeyRick, T. Ricky Husny.
 ![LoRA](https://img.shields.io/badge/LoRA-Fine%20Tuning-blue?style=for-the-badge)
 ![OSINT](https://img.shields.io/badge/OSINT-Public%20Data-green?style=for-the-badge)
 
+
+**DevOps and Cloud**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
 **Connect**
 
 [![Website](https://img.shields.io/badge/Website-richkeyrick.com-gold?style=for-the-badge)](https://richkeyrick.com)
