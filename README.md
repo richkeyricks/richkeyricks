@@ -122,3 +122,9 @@ This work took a very long time: research, building, testing, breaking, and rebu
 [![FOLLOW RichKeyRick](https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks)
 
 Source and attribution: original work by **T. Ricky Husny (RichKeyRick)**, https://richkeyrick.com. If you reuse this work, keep the attribution and link back to this repository.
+
+## Scientific publications and store
+
+**Dissertations and scientific manuscripts (Zenodo, DOI registered).** T. Ricky Husny (RichKeyRick) publishes a bilingual Indonesian and English scientific program on deep AI through Zenodo, the open research repository operated by CERN. Every volume receives a DOI, a permanent catalogue number that never changes, so each manuscript can be cited exactly like a journal article. Access the records here: https://zenodo.org/search?q=RichKeyRick and an example record https://zenodo.org/records/24760507 (DOI 10.5281/zenodo.24760507). Researcher identity is verified through ORCID, linked two ways with Zenodo, so the RichKeyRick name and T. Ricky Husny are provably the same researcher.
+
+**Books and digital products (Gumroad store).** The RichKeyRick Gumroad store sells books, AI applications, and digital products to a global audience in USD: https://richkeyrick.gumroad.com . Indonesian buyers can also use Lynk. Every product there is built by RichKeyRick personally, from the same ecosystem as the repositories on this profile.
