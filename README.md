@@ -107,16 +107,12 @@ Brands and founders: if your ritual, product, or expertise deserves an AI experi
 
 T. Ricky Husny, dikenal sebagai RichKeyRick, adalah Executive AI Architect dan Full Stack Systems Engineer dari Jakarta. Ia membangun aplikasi AI konsumen, alat audio AI, otomasi trading, dan sistem multi agen. Pendiri CreateMe AI dan Haineo AI.
 
----
-
-Copyright © 2026 RichKeyRick, T. Ricky Husny.
-
 
 ## Featured: A.L.I.E.N-G.O.D and SUPER EZ ADS
 
-> **A.L.I.E.N-G.O.D** — Agentic Learning Intelligence Engine Network, Global Observation Dashboard. See the world like a god, act like an agent, learn like a brain. Public OSINT, cited evidence, Bayesian confidence.
+> **A.L.I.E.N-G.O.D** : Agentic Learning Intelligence Engine Network, Global Observation Dashboard. See the world like a god, act like an agent, learn like a brain. Public OSINT, cited evidence, Bayesian confidence.
 >
-> **SUPER EZ ADS (S.E.A)** — Super EZ Paid Ads by RichKeyRick. Zero confusion, zero budget leaks, Google Meta TikTok ads set in minutes.
+> **SUPER EZ ADS (S.E.A)** : Super EZ Paid Ads by RichKeyRick. Zero confusion, zero budget leaks, Google Meta TikTok ads set in minutes.
 
 | Product | What it does |
 |---|---|
@@ -129,43 +125,79 @@ Copyright © 2026 RichKeyRick, T. Ricky Husny.
 | [CreateMe](https://github.com/richkeyricks/CreateMe) | AI image and content creator |
 | [AI Digital Human](https://github.com/richkeyricks/AI-Digital-Human---Interactive-Quantum-AI-) | Conversational avatar interface |
 
-## Tech Stack
+## Languages and Tools
 
-**Languages and Frameworks**
+Tools below are grouped by the work they support. They come from public repositories, live products, and the RichKeyRick portfolio. GitHub top languages and activity cards further down are generated from the account itself.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&logo=node.js&logoColor=white)
+### Languages
 
-**AI and ML**
+<p align="left"><img src="https://skillicons.dev/icons?i=python,ts,js,rust,html,css,bash,md&perline=12" alt="python, ts, js, rust, html, css, bash, md"></p>
 
-![LLM](https://img.shields.io/badge/LLM-Agents-gold?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-Cited%20Evidence-cyan?style=for-the-badge)
-![LoRA](https://img.shields.io/badge/LoRA-Fine%20Tuning-blue?style=for-the-badge)
-![OSINT](https://img.shields.io/badge/OSINT-Public%20Data-green?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MQL5 Bridge](https://img.shields.io/badge/MQL5_Bridge-0b1f17?style=for-the-badge) ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
+### Frontend and product interface
 
-**DevOps and Cloud**
+<p align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs&perline=12" alt="react, nextjs, vite, tailwind, threejs, figma"></p>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
+![Astro](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge) ![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-000000?style=for-the-badge) ![Responsive UI](https://img.shields.io/badge/Responsive_UI-14532d?style=for-the-badge) ![UI UX Psychology](https://img.shields.io/badge/UI_UX_Psychology-b8860b?style=for-the-badge)
 
-**Databases**
+### Backend and APIs
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<p align="left"><img src="https://skillicons.dev/icons?i=nodejs,express,graphql&perline=12" alt="nodejs, express, fastapi, flask, graphql, postman"></p>
 
-**Connect**
+![REST API](https://img.shields.io/badge/REST_API-0e7a4f?style=for-the-badge) ![WebSocket](https://img.shields.io/badge/WebSocket-14532d?style=for-the-badge) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white) ![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white) ![MetaTrader 5](https://img.shields.io/badge/MetaTrader_5-0b1f17?style=for-the-badge) ![Webhook](https://img.shields.io/badge/Webhook-7c5c10?style=for-the-badge)
 
-[![Website](https://img.shields.io/badge/Website-richkeyrick.com-gold?style=for-the-badge)](https://richkeyrick.com)
-[![YouTube](https://img.shields.io/badge/YouTube-%40richkeyrick-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@richkeyrick)
-[![GitHub](https://img.shields.io/badge/GitHub-richkeyricks-black?style=for-the-badge&logo=github)](https://github.com/richkeyricks)
+### AI, agents, and data
+
+<p align="left"><img src="https://skillicons.dev/icons?i=numpy&perline=12" alt="pytorch, tensorflow, sklearn, pandas, numpy, opencv"></p>
+
+![LLM Agents](https://img.shields.io/badge/LLM_Agents-b8860b?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0e7a4f?style=for-the-badge) ![LoRA](https://img.shields.io/badge/LoRA-2563EB?style=for-the-badge) ![QLoRA](https://img.shields.io/badge/QLoRA-1D4ED8?style=for-the-badge) ![GGUF](https://img.shields.io/badge/GGUF-111827?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white) ![Embeddings](https://img.shields.io/badge/Embeddings-0f766e?style=for-the-badge) ![Vector Search](https://img.shields.io/badge/Vector_Search-14532d?style=for-the-badge) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-7c2d12?style=for-the-badge) ![Speech AI](https://img.shields.io/badge/Speech_AI-334155?style=for-the-badge) ![OSINT Public Data](https://img.shields.io/badge/OSINT_Public_Data-166534?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-854d0e?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge) ![Agent Skills](https://img.shields.io/badge/Agent_Skills-b8860b?style=for-the-badge) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![LiveKit](https://img.shields.io/badge/LiveKit-111827?style=for-the-badge)
+
+### Databases and storage
+
+<p align="left"><img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql&perline=12" alt="postgres, sqlite, redis, mongodb, supabase, firebase"></p>
+
+### DevOps, cloud, and delivery
+
+<p align="left"><img src="https://skillicons.dev/icons?i=docker,github,githubactions,cloudflare,vercel,linux,windows,git,vscode&perline=12" alt="docker, github, githubactions, cloudflare, vercel, linux, windows, git, vscode"></p>
+
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![SEO](https://img.shields.io/badge/SEO-0e7a4f?style=for-the-badge) ![IndexNow](https://img.shields.io/badge/IndexNow-14532d?style=for-the-badge) ![Google Search Console](https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white) ![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+
+### Audio, video, and creative production
+
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white) ![AI Mastering](https://img.shields.io/badge/AI_Mastering-0b1f17?style=for-the-badge) ![Stem Separation](https://img.shields.io/badge/Stem_Separation-14532d?style=for-the-badge) ![DSP](https://img.shields.io/badge/DSP-334155?style=for-the-badge) ![LUFS](https://img.shields.io/badge/LUFS-b8860b?style=for-the-badge) ![True Peak](https://img.shields.io/badge/True_Peak-7c5c10?style=for-the-badge) ![Podcast AI](https://img.shields.io/badge/Podcast_AI-0e7a4f?style=for-the-badge) ![Video AI](https://img.shields.io/badge/Video_AI-111827?style=for-the-badge) ![Thumbnail Design](https://img.shields.io/badge/Thumbnail_Design-b91c1c?style=for-the-badge) ![Copywriting](https://img.shields.io/badge/Copywriting-854d0e?style=for-the-badge)
+
+### Marketing, commerce, and publishing
+
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white) ![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![TikTok Ads](https://img.shields.io/badge/TikTok_Ads-000000?style=for-the-badge&logo=tiktok&logoColor=white) ![AdSense](https://img.shields.io/badge/AdSense-4285F4?style=for-the-badge&logo=googleadsense&logoColor=white) ![Adsterra](https://img.shields.io/badge/Adsterra-111827?style=for-the-badge) ![Shopee](https://img.shields.io/badge/Shopee-EE4D2D?style=for-the-badge&logo=shopee&logoColor=white) ![Gumroad](https://img.shields.io/badge/Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=white) ![Lynk](https://img.shields.io/badge/Lynk-0e7a4f?style=for-the-badge) ![Mayar](https://img.shields.io/badge/Mayar-14532d?style=for-the-badge) ![Agensi](https://img.shields.io/badge/Agensi-b8860b?style=for-the-badge) ![Zenodo DOI](https://img.shields.io/badge/Zenodo_DOI-1682D4?style=for-the-badge) ![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white) ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white) ![WhatsApp Channel](https://img.shields.io/badge/WhatsApp_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+
+## Achievements
+
+<p align="left">
+  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="72" alt="GitHub Achievement Quickdraw">
+  <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="72" alt="GitHub Achievement YOLO">
+  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" alt="GitHub Achievement Pull Shark">
+</p>
+
+Quickdraw, YOLO, and Pull Shark are shown on the public GitHub profile. No achievement is listed here unless GitHub shows it.
+
+## Highlights
+
+![Founder CreateMe AI](https://img.shields.io/badge/Founder_CreateMe_AI-0b1f17?style=for-the-badge) ![Founder Haineo AI](https://img.shields.io/badge/Founder_Haineo_AI-14532d?style=for-the-badge) ![Zenodo DOI Research](https://img.shields.io/badge/Zenodo_DOI_Research-1682D4?style=for-the-badge) ![ORCID Researcher](https://img.shields.io/badge/ORCID_Researcher-A6CE39?style=for-the-badge&logo=orcid&logoColor=white) ![Agensi Skills Live](https://img.shields.io/badge/Agensi_Skills_Live-b8860b?style=for-the-badge) ![Shopee Services Live](https://img.shields.io/badge/Shopee_Services_Live-EE4D2D?style=for-the-badge&logo=shopee&logoColor=white) ![Gumroad Store](https://img.shields.io/badge/Gumroad_Store-FF90E8?style=for-the-badge&logo=gumroad&logoColor=white) ![Jakarta Remote Ready](https://img.shields.io/badge/Jakarta_Remote_Ready-7c5c10?style=for-the-badge)
+
+## Organizations and communities
+
+GitHub does not currently show a public organization membership on this profile, so no organization logo is claimed here. The brands and communities below are founded or led by RichKeyRick outside GitHub organization membership.
+
+| Brand or community | Role |
+|---|---|
+| CreateMe AI | Founder and CEO |
+| Haineo AI | Founder and CEO |
+| RichKeyRick | Founder, AI products and services |
+| Teknologi Viral | Founder, Indonesian technology media |
+| AI Bareng | Founder, beginner friendly AI learning |
+| MusikTek Community | Founder, music technology community since 2000 |
+| JualSecond | Founder, secondhand marketplace with AI |
 
 
 ## Applications and stores
@@ -190,12 +222,6 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 ![GitHub followers](https://img.shields.io/github/followers/richkeyricks?style=for-the-badge&color=cyan&label=FOLLOWERS)
 
 
-## Contribution Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=richkeyricks&layout=compact&theme=dark)
-
 
 ## Applications, 138+ built
 
@@ -219,7 +245,9 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 ## GitHub activity
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark" alt="RichKeyRick GitHub stats"></p>
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=richkeyricks&theme=dark" alt="RichKeyRick contribution streak"></p>
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=richkeyricks&layout=compact&theme=dark" alt="RichKeyRick top languages"></p>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=richkeyricks&theme=github-dark&hide_border=true" alt="RichKeyRick contribution activity graph"></p>
 
 <p align="center"><a href="https://github.com/richkeyricks/richkeyricks"><img src="https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-months-of-nights.webp" width="72%" alt="Months of sleepless nights, one star"></a></p>
 
-Copyright T. Ricky Husny (RichKeyRick).
+Copyright © 2026 T. Ricky Husny (RichKeyRick).
