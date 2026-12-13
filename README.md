@@ -246,6 +246,25 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 | [JualSecond](https://jualsecond.com) | Secondhand marketplace AI |
 | [RichKeyRick](https://richkeyrick.com) | AI applications and services |
 
+## Before AI: businesses, communities, and the long road here
+
+![Patreon account history](https://img.shields.io/badge/Patreon-account_history-7c3aed?style=flat-square) ![Payoneer account history](https://img.shields.io/badge/Payoneer-account_history-0f766e?style=flat-square) ![Gmail](https://img.shields.io/badge/Gmail-richkeyrick-334155?style=flat-square) ![Yahoo Mail history](https://img.shields.io/badge/Yahoo_Mail-archive-475569?style=flat-square) ![Friendster archive](https://img.shields.io/badge/Friendster-archive-64748b?style=flat-square) ![MySpace archive](https://img.shields.io/badge/MySpace-archive-64748b?style=flat-square) ![MusicTag archive](https://img.shields.io/badge/MusicTag-archive-64748b?style=flat-square) ![AC Forum archive](https://img.shields.io/badge/AC_Forum-archive-64748b?style=flat-square)
+
+The AI work did not start in a vacuum. Ricky stated this history on 13 December 2026, and it is recorded here as personal history, with archive labels where an old account or community has not been verified as active today.
+
+Email evidence in the RichKeyRick mailbox shows a Patreon account addressed to RichkeyRick in 2023 and a Payoneer account addressed to Ricky Husny, with account messages going back to 2022. Those records prove account history. They do not prove that a public creator page or payout route is active today, so no sponsor link is claimed from them here. Gmail is the working RichKeyRick mailbox. Yahoo Mail belongs to the older archive.
+
+The older internet is part of the trail too: Friendster, MySpace, MusicTag, and AC Forum. Those names are kept here so people from that era can still find the same person behind RichKeyRick.
+
+In Lhokseumawe, the family and business years included Puspa Travel, a travel business started by Ricky's parents and later part of the work he lived through, Best Studio, Best Studio Karaoke, Best Studio Cafe, and Executive Cafe. Food, karaoke, travel, studio work, and the technical systems behind them took years. That is where much of the practical business instinct came from: customers, cash, sound, rooms, schedules, broken equipment, and fixing things while people were waiting.
+
+Computers ran through the same years. People around him learned computers from Ricky, including people who already had formal IT around them. Tennis and local technical work also sat beside the businesses. The current AI systems carry that history forward: build the thing, run it in public, repair it, and keep the receipts.
+
+### Sejarah singkat
+
+Sebelum AI, ada usaha keluarga dan usaha sendiri di Lhokseumawe: Puspa Travel, Best Studio, Best Studio Karaoke, Best Studio Cafe, dan Executive Cafe. Ada juga era Friendster, MySpace, MusicTag, dan AC Forum. Patreon dan Payoneer tercatat dari email lama RichKeyRick dan Ricky Husny. Gmail adalah email kerja sekarang, Yahoo Mail masuk arsip lama. Nama nama lama ini dicantumkan sebagai sejarah, bukan klaim akun aktif.
+
+
 ## GitHub activity
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark" alt="RichKeyRick GitHub stats"></p>
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=richkeyricks&theme=dark" alt="RichKeyRick contribution streak"></p>
