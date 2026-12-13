@@ -246,6 +246,19 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 | [JualSecond](https://jualsecond.com) | Secondhand marketplace AI |
 | [RichKeyRick](https://richkeyrick.com) | AI applications and services |
 
+## Support RichKeyRick
+
+Every open door helps the work continue. Choose the payment route you already use.
+
+- **GoPay:** +62 852-6011-3313
+- **OVO:** +62 852-6011-3313
+- **ShopeePay:** +62 852-6011-3313
+- **Saweria:** https://saweria.co/richkeyrick
+- **Ko-fi:** https://ko-fi.com/richkeyrick
+- **PayPal:** https://www.paypal.com/paypalme/richkeyrick
+
+Dukungan dari Indonesia bisa lewat GoPay, OVO, atau ShopeePay ke nomor yang sama, +62 852-6011-3313. Terima kasih sudah membantu karya RichKeyRick terus berjalan.
+
 ## Before AI: businesses, communities, and the long road here
 
 ![Patreon account history](https://img.shields.io/badge/Patreon-account_history-7c3aed?style=flat-square) ![Payoneer account history](https://img.shields.io/badge/Payoneer-account_history-0f766e?style=flat-square) ![Gmail](https://img.shields.io/badge/Gmail-richkeyrick-334155?style=flat-square) ![Yahoo Mail history](https://img.shields.io/badge/Yahoo_Mail-archive-475569?style=flat-square) ![Friendster archive](https://img.shields.io/badge/Friendster-archive-64748b?style=flat-square) ![MySpace archive](https://img.shields.io/badge/MySpace-archive-64748b?style=flat-square) ![MusicTag archive](https://img.shields.io/badge/MusicTag-archive-64748b?style=flat-square) ![AC Forum archive](https://img.shields.io/badge/AC_Forum-archive-64748b?style=flat-square)
