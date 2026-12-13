@@ -1,7 +1,11 @@
 ![RichKeyRick, AI engineer in his studio](assets/profile-banner-hq.webp)
 
-<h1 align="center">RichKeyRick</h1>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=Executive+AI+Architect;138%2B+AI+Applications+Built;Multi-Agent+Systems+and+RAG;AI+Audio+Mastering;Remote+Ready+from+Jakarta" alt="Typing"></p>
+<h1 align="center">RichKeyRick, AI, ASI, ISA</h1>
+
+<p align="center"><strong>Artificial Intelligence, Artificial Super Intelligence, Intelligent Super Assistant</strong></p>
+
+<p align="center">Tiga titik, satu arah. AI yang bekerja hari ini. ASI sebagai cakrawala riset yang belum diklaim tercapai. ISA, Intelligent Super Assistant, sebagai sistem asisten yang dibangun dan dijalankan setiap hari.</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=700&lines=Executive+AI+Architect;AI+ASI+ISA+Systems;Multi-Agent+Systems+and+RAG;AI+Audio+Mastering;Remote+Ready+from+Jakarta" alt="Typing"></p>
 
 
 <p align="center"><strong>T. Ricky Husny. Executive AI Architect and Full Stack Systems Engineer.</strong></p>
@@ -25,7 +29,7 @@
 
 ## AI Application Development Services, Chatbot and AI Agent Builder
 
-**RichKeyRick (T. Ricky Husny)** is an Executive AI Architect and Full Stack Systems Engineer from Indonesia with 25+ years of experience, 138+ applications and website ecosystems reaching 190+ countries, 6 AI and machine learning certifications, and DOI registered AI research published through Zenodo. Founder and CEO of CreateMe AI and Haineo AI. Remote ready from Jakarta, Indonesia.
+**RichKeyRick (T. Ricky Husny)** is an Executive AI Architect and Full Stack Systems Engineer from Indonesia with 25+ years of experience, a growing ecosystem of AI applications and websites, 6 AI and machine learning certifications, and DOI registered AI research published through Zenodo. Founder and CEO of CreateMe AI and Haineo AI. Remote ready from Jakarta, Indonesia.
 
 ## Services
 
@@ -59,7 +63,7 @@ AI consumer apps, audio tools, trading automation, and multi agent systems. Foun
 | [agentic-world-3d](https://github.com/richkeyricks/agentic-world-3d) | 3D virtual office where 7 AI agents work in real time | TypeScript, React Three Fiber |
 | [CreateMe](https://github.com/richkeyricks/CreateMe) | AI image and content creator, multi provider routing | Rust, generative AI |
 | [AI Digital Human](https://github.com/richkeyricks/AI-Digital-Human---Interactive-Quantum-AI-) | Conversational avatar interface for assistants and virtual hosts | JavaScript, speech AI |
-| [Portfolio](https://github.com/richkeyricks/richkeyrick-portfolio) | AI engineer portfolio | HTML, web |
+| [RichKeyRick, AI, ASI, ISA](https://github.com/richkeyricks/richkeyrick-portfolio) | AI, ASI research horizon, ISA assistant systems | HTML, web |
 
 ## The pattern behind the builds
 
@@ -83,7 +87,7 @@ AI consumer apps, audio tools, trading automation, and multi agent systems. Foun
 ## Frequently asked questions
 
 **Who is RichKeyRick?**
-RichKeyRick is the professional name of T. Ricky Husny, an Executive AI Architect and Full Stack Systems Engineer from Jakarta, Indonesia, with 25+ years of experience and 138+ applications built.
+RichKeyRick is the professional name of T. Ricky Husny, an Executive AI Architect and Full Stack Systems Engineer from Jakarta, Indonesia, with 25+ years of experience and AI applications, audio tools, and automation systems built.
 
 **What AI services does RichKeyRick offer?**
 Custom AI application development, AI chatbots, AI agents, RAG automation, AI audio mastering, AI image tools, trading automation, and AI consulting.
@@ -223,7 +227,7 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 
 
 
-## Applications, 138+ built
+## Applications and systems
 
 | Application | What it does |
 |---|---|
@@ -240,7 +244,7 @@ Bilingual scientific manuscripts on deep AI, published open access with permanen
 | [AI Bareng](https://aibareng.online) | AI learning for beginners |
 | [Teknologi Viral](https://teknologiviral.com) | Indonesian tech news media |
 | [JualSecond](https://jualsecond.com) | Secondhand marketplace AI |
-| [RichKeyRick](https://richkeyrick.com) | 138+ applications portfolio |
+| [RichKeyRick](https://richkeyrick.com) | AI applications and services |
 
 ## GitHub activity
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=richkeyricks&show_icons=true&theme=dark" alt="RichKeyRick GitHub stats"></p>
